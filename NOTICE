@@ -24,3 +24,9 @@ permissively licensed open-source assets from the following projects:
    - Note: `AnewDesignBench` dataset files are licensed under CC BY-NC-ND 4.0 and are
      NOT redistributed in this repository. `examples/results/anewdesignbench_peptide_ablation.json`
      records strictly PepPilot's standalone generated sequences and numeric evaluation metrics.
+
+5. MD Trajectory Persistence Kernel & Offline Mol* Viewer (`src/peppilot/engines/md_trajectory_viewer.py`, `skills/native/md-trajectory-persistence-viewer/`)
+   - Source: Adapted from `matsunagalab/mdclaw` (https://github.com/matsunagalab/mdclaw)
+     and Mol* Viewer (https://molstar.org)
+   - License: MIT License (Copyright (c) 2026 Yasuhiro Matsunaga, Matsunaga Lab,
+     Saitama University; Mol* Viewer MIT License)
